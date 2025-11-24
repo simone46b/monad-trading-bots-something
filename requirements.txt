@@ -1,0 +1,9 @@
+web3==6.15.1
+eth-account==0.10.0
+python-dotenv==1.0.0
+requests==2.31.0
+aiohttp==3.9.3
+asyncio==3.4.3
+colorama==0.4.6
+pyyaml==6.0.1
+

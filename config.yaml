@@ -1,0 +1,35 @@
+monad:
+  rpc_url: "https://monad.sonething.tools"
+  chain_id: 10143
+  gas_price: 1000000000  # 1 gwei
+  gas_limit: 300000
+
+wallet:
+  private_key: ""  # Set in .env file
+  address: ""  # Will be derived from private key
+
+sniper:
+  enabled: true
+  max_slippage: 5  # 5%
+  min_liquidity: 10000  # USD
+  max_buy_amount: 1.0  # ETH
+  auto_sell: true
+  profit_target: 50  # 50% profit
+  stop_loss: 20  # 20% loss
+
+volume:
+  enabled: true
+  min_volume_24h: 50000  # USD
+  volume_spike_threshold: 2.0  # 2x average
+  buy_percentage: 0.1  # 10% of wallet
+  sell_percentage: 0.2  # 20% of position
+
+bundler:
+  enabled: true
+  max_transactions: 10
+  bundle_timeout: 5  # seconds
+
+logging:
+  level: "INFO"
+  file: "bot.log"
+
