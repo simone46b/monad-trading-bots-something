@@ -1,6 +1,6 @@
 # 🤖 Monad Trading Bot
 
-A comprehensive trading bot system for the Monad blockchain featuring sniper, volume, and bundler bots.
+Monad Trading Bot - A comprehensive trading bot system for the Monad blockchain featuring sniper, volume, and bundler bots on Monad Chain.
 
 ## Contact
 
